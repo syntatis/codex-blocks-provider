@@ -1,0 +1,73 @@
+{
+	"name": "syntatis/codex-blocks-provider",
+	"description": "WordPress® block type registration service provider",
+	"keywords": [
+		"wordpress",
+		"plugin",
+		"codex",
+		"service-provider",
+		"block",
+		"block-json"
+	],
+	"authors": [
+		{
+			"name": "Thoriq Firdaus",
+			"homepage": "https://github.com/tfirdaus"
+		}
+	],
+	"license": "MIT",
+	"autoload": {
+		"psr-4": {
+			"Codex\\Blocks\\": "app/"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Codex\\Tests\\": [
+				"tests/app/",
+				"tests/phpunit/"
+			]
+		}
+	},
+	"require": {
+		"php": "^7.4 || ^8.0"
+	},
+	"require-dev": {
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+		"phpcompatibility/php-compatibility": "^9.3",
+		"phpstan/extension-installer": "^1.4",
+		"phpstan/phpstan": "^2.2",
+		"phpstan/phpstan-phpunit": "^2.1",
+		"phpstan/phpstan-strict-rules": "^2.0",
+		"phpunit/phpunit": "^9.6",
+		"roots/wordpress": "^7.2",
+		"symfony/var-dumper": "^5.4",
+		"syntatis/codex": "^0.6",
+		"syntatis/coding-standard": "^2.1",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-phpunit/wp-phpunit": "^7.2",
+		"yoast/phpunit-polyfills": "^4.0"
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
+	"scripts": {
+		"analyze": "phpstan --memory-limit=512M",
+		"format": "phpcbf",
+		"lint": "phpcs",
+		"test": "phpunit --no-coverage",
+		"test:coverage": "phpunit"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"phpstan/extension-installer": true,
+			"roots/wordpress-core-installer": true
+		},
+		"optimize-autoloader": true,
+		"preferred-install": "dist",
+		"sort-packages": true
+	},
+	"non-feature-branches": [
+		"dependabot/*"
+	]
+}

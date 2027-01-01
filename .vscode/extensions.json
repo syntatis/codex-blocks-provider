@@ -1,0 +1,10 @@
+{
+	"recommendations": [
+		"bmewburn.vscode-intelephense-client",
+		"dotjoshjohnson.xml",
+		"editorconfig.editorconfig",
+		"neilbrayfield.php-docblocker",
+		"sanderronde.phpstan-vscode",
+		"valeryanm.vscode-phpsab",
+	]
+}
